@@ -48,6 +48,21 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({ onNavigate }) => {
       label: 'Healthcare & Clinics',
       count: FEATURED_PROJECTS.filter((p) => p.category === 'healthcare').length,
     },
+    {
+      id: 'full-builds',
+      label: 'Construction',
+      count: FEATURED_PROJECTS.filter((p) => p.category === 'full-builds').length,
+    },
+    {
+      id: 'residential-interiors',
+      label: 'Residential Interiors',
+      count: FEATURED_PROJECTS.filter((p) => p.category === 'residential-interiors').length,
+    },
+    {
+      id: 'commercial',
+      label: 'Commercial Offices',
+      count: FEATURED_PROJECTS.filter((p) => p.category === 'commercial').length,
+    },
   ];
 
   const filteredProjects = FEATURED_PROJECTS.filter((project) => {
