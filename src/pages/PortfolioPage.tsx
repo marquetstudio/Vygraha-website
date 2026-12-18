@@ -113,7 +113,7 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({ onNavigate }) => {
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-neutral-200 bg-neutral-100 shadow-sm aspect-[4/3]">
                 <img
-                  src={getAssetUrl('assets/portfolio_photos/mokobara-main.png')}
+                  src={getAssetUrl('assets/portfolio_photos/mokobara-main.webp')}
                   alt="Mokobara Flagship Retail Store by Vygraha"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
@@ -185,6 +185,8 @@ export const PortfolioPage: React.FC<PortfolioPageProps> = ({ onNavigate }) => {
                           <img
                             src={imgSrc}
                             alt={`${project.title} – photo ${idx + 1}`}
+                            loading="lazy"
+                            decoding="async"
                             referrerPolicy="no-referrer"
                             className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                           />

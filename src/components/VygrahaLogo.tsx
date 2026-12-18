@@ -16,7 +16,7 @@ export const VygrahaLogo: React.FC<VygrahaLogoProps> = ({
 
   return (
     <img
-      src={getAssetUrl('vygraha-logo.png')}
+      src={getAssetUrl('vygraha-logo.webp')}
       alt="Vygraha Interiors and Construction Services"
       className={`${heightClass} w-auto object-contain select-none ${className}`}
     />
